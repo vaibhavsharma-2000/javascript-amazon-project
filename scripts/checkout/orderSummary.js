@@ -7,11 +7,6 @@ import { deliveryOptions, getDeliveryOption } from "../../data/deliveryOptions.j
 import { renderPaymentSummary } from "./paymentSummary.js";
 
 
-hello();
-
-const today = dayjs();
-const deliveryDate = today.add(deliveryOptions.deliveryDays, 'days');
-
  export function renderOrderSummary() {
 
 
